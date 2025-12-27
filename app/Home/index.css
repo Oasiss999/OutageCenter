@@ -1,0 +1,41 @@
+
+.header{ 
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-size: 5rem;
+    width: 100%;
+    text-align: center;
+    z-index: 1000;
+
+}
+
+.ButtonContainer{
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height:100%;
+    justify-content: center;
+    margin-top: 50rem;
+}
+
+.ButtonStyle{
+    border: solid;
+    border-radius: 150px;
+    border-width: 1px;
+    margin-right: 1%;
+    width: 15%;
+    height: 5rem;
+    background: linear-gradient(180deg, #e0f7fa, #509ca7);
+    color: black;
+    font-size: 1.5rem;
+  
+}
+
+.ButtonStyle:hover{
+    background: linear-gradient(180deg, #3b7e88, #e0f7fa);
+    cursor: pointer;
+    color:rgb(53, 53, 53);
+    box-shadow: 0 0 20px rgba(46, 180, 204, 0.8), 0 0 40px rgba(30, 135, 153, 0.5);
+}

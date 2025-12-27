@@ -1,0 +1,47 @@
+.header{ 
+    position: fixed;
+    display: flex;
+    top: 0;
+    left: 0;
+    font-size: 2rem;
+    width: 100%;
+    text-align: center;
+    z-index: 1000;
+
+}
+
+.backButton{
+    margin-top: 1rem;
+    font-size: 2rem;
+    margin-left: 1rem;
+    width: 5rem;
+    height: 3rem;
+    border: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: #1eb9d1;
+    cursor: pointer;
+    background: linear-gradient(180deg, #e3f9fc, #2bb7cc);
+}
+
+.backButton:hover{
+    transform: scale(1.1);
+    color: rgb(53, 53, 53);
+    box-shadow: 0 0 10px rgba(46, 180, 204, 0.8), 0 0 20px rgba(30, 135, 153, 0.5);
+}
+.title{
+    flex-grow: 1;
+    margin-right: 3rem;
+}
+
+.reportForm{
+    margin-top: 10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.anInput{
+    margin-bottom: 1rem;
+}
